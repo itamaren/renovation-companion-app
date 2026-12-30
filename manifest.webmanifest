@@ -1,0 +1,5 @@
+{
+  "name": "הבית שלנו", "short_name": "הבית שלנו", "lang": "he", "dir": "rtl", "start_url": "./", "scope": "./",
+  "display": "standalone", "background_color": "#EDF1F5", "theme_color": "#EDF1F5",
+  "icons": [{ "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}
